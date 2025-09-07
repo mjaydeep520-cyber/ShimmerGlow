@@ -1,0 +1,515 @@
+/* src/pages/About.css */
+.about-page {
+  font-family: 'Montserrat', sans-serif;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.about-hero {
+  height: 70vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3)), 
+              url('https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: -82px; /* Adjust for fixed navbar */
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.hero-content p {
+  font-size: 1.5rem;
+  font-weight: 300;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 2rem;
+}
+
+/* Section Header */
+.section-headerA {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-headerA h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: #795F26;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.divider {
+  height: 3px;
+  width: 80px;
+  background: #795F26;
+  margin: 0 auto;
+}
+
+/* Introduction Section */
+.intro-section {
+  background-color: #f9f7f2;
+  padding: 1rem 0;
+}
+
+.intro-section .container {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+
+.intro-content {
+  flex: 1;
+}
+
+.intro-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: #795F26;
+  margin-bottom: 1.5rem;
+}
+
+.intro-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+.intro-image {
+  flex: 1;
+}
+
+.jewelry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 15px;
+  height: 400px;
+}
+
+.grid-item {
+  border-radius: 8px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.grid-item:hover {
+  transform: translateY(-5px);
+}
+
+.item1 {
+  background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), 
+              url('https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80');
+}
+
+.item2 {
+  background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), 
+              url('https://images.unsplash.com/photo-1535632787340-7edb75a9b4f0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80');
+}
+
+.item3 {
+  background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), 
+              url('https://images.unsplash.com/photo-1617117480620-554bbd0222c2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80');
+}
+
+.item4 {
+  background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), 
+              url('https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80');
+}
+
+/* Who We Are Section */
+.who-we-are {
+  background-color: white;
+  padding: 1rem 0;
+}
+
+.who-we-are .content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.who-we-are p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* Unique Features Section */
+.unique-section {
+  background-color: #f9f7f2;
+  padding: 1rem 0;
+}
+
+.unique-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.feature {
+  background: white;
+  padding: 1%;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.feature:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.feature .icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.feature h3 {
+  color: #795F26;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.feature p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Vision Section */
+.vision-section {
+  background: linear-gradient(to right, #f9f7f2 50%, white 50%);
+  padding: 1rem 0;
+}
+
+.vision-content {
+  display: flex;
+  align-items: center;
+  min-height: 400px;
+}
+
+.vision-text {
+  flex: 1;
+  padding-right: 3rem;
+}
+
+.vision-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+.vision-image {
+  flex: 1;
+  height: 400px;
+  background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), 
+              url('https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80');
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Export Section */
+.export-section {
+  background-color: white;
+  padding: 1rem 0;
+}
+
+.export-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.export-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.world-map {
+  position: relative;
+  height: 300px;
+  background: url('https://upload.wikimedia.org/wikipedia/commons/8/83/Equirectangular_projection_SW.jpg');
+  background-size: cover;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.map-point {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #795F26;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 0 0 3px rgba(121, 95, 38, 0.5);
+  animation: pulse 2s infinite;
+}
+
+.map-point::after {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  top: -50%;
+  left: -50%;
+  border-radius: 50%;
+  background: rgba(121, 95, 38, 0.2);
+  animation: ripple 3s infinite;
+}
+
+.india { top: 45%; left: 72%; }
+.usa { top: 38%; left: 22%; }
+.uk { top: 30%; left: 47%; }
+.uae { top: 42%; left: 62%; }
+.australia { top: 70%; left: 88%; }
+.canada { top: 25%; left: 20%; }
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(121, 95, 38, 0.7); }
+  70% { box-shadow: 0 0 0 10px rgba(121, 95, 38, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(121, 95, 38, 0); }
+}
+
+@keyframes ripple {
+  0% { transform: scale(0.5); opacity: 1; }
+  100% { transform: scale(2); opacity: 0; }
+}
+
+/* Location Section */
+.location-section {
+  background-color: #f9f7f2;
+  padding: 5rem 0;
+}
+
+.location-content {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+
+.location-map {
+  flex: 1;
+  height: 400px;
+  background: url('https://images.unsplash.com/photo-1623341215095-6a4b0db2a0a8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80');
+  background-size: cover;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.map-marker {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.marker-pin {
+  width: 30px;
+  height: 30px;
+  background: #795F26;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  position: relative;
+}
+
+.marker-pin::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  top: 5px;
+  left: 5px;
+}
+
+.marker-label {
+  position: absolute;
+  top: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #795F26;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.location-text {
+  flex: 1;
+}
+
+.location-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* Contact CTA */
+.contact-cta {
+  background: linear-gradient(rgba(121, 95, 38, 0.9), rgba(121, 95, 38, 0.8)), 
+              url('https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80');
+  background-size: cover;
+  background-position: center;
+  padding: 6rem 0;
+  text-align: center;
+  color: white;
+}
+
+.contact-cta h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-cta p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+}
+
+.cta-highlight {
+  font-size: 1.3rem !important;
+  font-weight: 500;
+  margin: 2.5rem auto !important;
+  font-style: italic;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn.primary {
+  background: white;
+  color: #795F26;
+  border: 2px solid white;
+}
+
+.btn.primary:hover {
+  background: transparent;
+  color: white;
+}
+
+.btn.secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn.secondary:hover {
+  background: white;
+  color: #795F26;
+}
+
+.btn .icon {
+  margin-right: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .intro-section .container,
+  .vision-content,
+  .location-content {
+    flex-direction: column;
+  }
+  
+  .vision-section {
+    background: #f9f7f2;
+  }
+  
+  .intro-image,
+  .vision-image,
+  .location-map {
+    width: 100%;
+    margin-top: 2rem;
+  }
+  
+  .vision-text {
+    padding-right: 0;
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+  
+  .hero-content p {
+    font-size: 1.2rem;
+  }
+  
+  .section-headerA h2 {
+    font-size: 2rem;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding: 1rem 1.5rem;
+  }
+  
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .jewelry-grid {
+    height: 300px;
+  }
+}

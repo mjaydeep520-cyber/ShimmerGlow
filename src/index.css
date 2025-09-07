@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fffdfd;
+  color: #333;
+}
+.hero {
+  background: #f6f0f0;
+  text-align: center;
+  padding: 60px 20px;
+}
+.btn {
+  background-color: #d49ea3;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.navbar {
+  display: flex;
+  gap: 20px;
+  padding: 15px;
+  background: #fff0f3;
+  justify-content: center;
+}
+.gallery .grid {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.gallery img {
+  width: 200px;
+  height: auto;
+}
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #f1e2e2;
+  margin-top: 40px;
+}
